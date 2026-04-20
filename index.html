@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCI Phase 3: Design - Omaima (132)</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 1000px; margin: auto; background: #f4f4f9; }
+        .container { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #2563eb; border-bottom: 2px solid #2563eb; }
+        .design-assets { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
+        .asset-card { flex: 1; min-width: 300px; border: 1px solid #ddd; padding: 15px; border-radius: 8px; }
+        img { max-width: 100%; border-radius: 5px; margin-top: 10px; }
+        canvas { background: #fff; border: 2px solid #333; width: 100%; height: 400px; margin-top: 20px; cursor: crosshair; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Phase 3: Interaction Design</h1>
+        <p><strong>Student C:</strong> Omaima Fatima (Seat No: 132)</p>
+
+        <div class="design-assets">
+            <div class="asset-card">
+                <h3>Interface Mockup</h3>
+                <p>Hand-drawn specification of the canvas and key-mapping interface.</p>
+                <img src="mockup.jpg" alt="Hand-drawn UI Mockup">
+            </div>
+            <div class="asset-card">
+                <h3>Dialog Notation</h3>
+                <p>Flowchart showing state transitions between Add, Move, and Delete modes.</p>
+                <img src="dialog_notation.png" alt="State Transition Diagram">
+            </div>
+        </div>
+
+        <hr>
+        <h2>Functional Implementation</h2>
+        <p>Press <kbd>b</kbd> to begin, <kbd>m</kbd> to move, and <kbd>d</kbd> to delete.</p>
+        <canvas id="polylineCanvas"></canvas>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
