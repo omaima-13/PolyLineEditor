@@ -11,9 +11,11 @@ I am responsible for Phase 3 (Design) of the Interaction Design process. My role
 * [cite_start]`dialog_notation.png`: A state transition flowchart showing how the system switches between drawing modes[cite: 29].
 * [cite_start]`hci_principles.md`: Documentation of the 4 HCI principles applied to this project.
 * `index.html`: My design gallery and the live deployment link.
-
+## Live Deployment
+View my requirements documentation and the live application here:  
+**https://github.com/omaima-13/PolyLineEditor**
 ## Team Repositories
-* **Student A (Requirements):** Bisma (B23110006022) - [Link]
-* **Student B (Analysis):** Muhammad Bilal Shahid (B23110006091) - [Link]
-* **Student C (Design):** Omaima Fatima (B23110006132) - [You are here]
-* **Student D (Implementation):** Muzammil Hussain (B23110006108) - [Link]
+* **Student A (Requirements):** Bisma (B23110006022) - [https://github.com/BismaLimbada/PolylineEditor/]
+* **Student B (Analysis):** Muhammad Bilal Shahid (B23110006091) - [https://github.com/GfxPeak/hci-cg-PolylineEditor]
+* **Student C (Design):** Omaima Fatima (B23110006132) - [https://github.com/omaima-13/PolyLineEditor]
+* **Student D (Implementation):** Muzammil Hussain (B23110006108) - [https://github.com/muzammilhussainnn/PolylLineEditor]
